@@ -1,11 +1,1 @@
-﻿# Portfolia-CMS
-# Created by Mian Hamza Waheed
-# Django + React Full-Stack Project
-
-# Setup:
-#   pip install django djangorestframework
-#   django-admin startproject core .
-#   python manage.py runserver
-
-print("Welcome to Portfolia-CMS!")
-print("Run: django-admin startproject core .")
+﻿flask>=2.3.0
